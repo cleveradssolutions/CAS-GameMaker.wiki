@@ -1,5 +1,4 @@
 ⚡ Prerequisites:
-
 Game Maker 2023.6.0.92+
 Android Minimum API Level: 21
 Android Target API Level: 33
